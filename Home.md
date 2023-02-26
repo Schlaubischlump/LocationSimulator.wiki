@@ -8,7 +8,7 @@ For the most common questions take a look at the [frequently asked question (FAQ
 
 Select a real iOS device or simulator device in the sidebar before you start to spoof your location.
 
-[How to select a device ⟩](order-1-get-started/topic-1-select-device.html)
+[How to select a device ⟩](Select-a-device)
 
 ---
 
